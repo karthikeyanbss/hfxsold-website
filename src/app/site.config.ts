@@ -32,7 +32,7 @@ export const SITE = {
   priceFrom: 'CA$99',
   freeConsult: 'Your first consultation is free — no obligation.',
   /** Google Calendar appointment booking page */
-  bookingUrl: 'https://calendar.app.google/RLrBNFLW5gnxKctD6',
+  bookingUrl: 'https://calendar.app.google/Tg6YrmCHxA3aGpNGA',
 
   about: [
     "I'm Karthikeyan Baskaran — a REALTOR® licensed by NSAR, helping clients buy and sell across Halifax and Nova Scotia. I work in both residential and commercial real estate, so whether you're looking for your first home, upsizing, selling, or investing in a commercial property, you get one trusted advisor for the whole journey.",

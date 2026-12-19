@@ -31,13 +31,15 @@ import { Tilt } from '../shared/tilt';
 
     <!-- ABOUT -->
     <section id="about" class="section container about">
-      <div class="portrait" appTilt>
+      <figure class="portrait">
         <div class="frame">
-          <img [src]="site.photo" [alt]="site.name + ' portrait'" loading="lazy">
-          <span class="free-badge">First consultation <strong>FREE</strong></span>
+          <img [src]="site.photo" [alt]="site.name + ', REALTOR®'" width="800" height="1000" loading="lazy">
         </div>
-        <div class="tag"><app-icon name="pin" /> {{ site.location }}</div>
-      </div>
+        <figcaption>
+          <span class="tag"><app-icon name="pin" /> {{ site.location }}</span>
+          <span class="free-badge">First consultation <strong>FREE</strong></span>
+        </figcaption>
+      </figure>
       <div class="about-copy">
         <span class="eyebrow">About</span>
         <h2>Real estate advice that puts <span class="gold">you</span> first.</h2>
@@ -116,21 +118,22 @@ import { Tilt } from '../shared/tilt';
     @media (max-width:820px){.hero-shade{background:linear-gradient(0deg,var(--bg) 20%,rgba(11,13,18,.55) 60%,rgba(11,13,18,.3))}.hero-content{padding-top:40svh}}
 
     .about{display:grid;grid-template-columns:5fr 7fr;gap:5rem;align-items:center}
-    .portrait{position:relative}
-    .frame{aspect-ratio:4/5;border:1px solid var(--line);background:radial-gradient(80% 70% at 50% 30%,rgba(201,164,92,.18),transparent 70%),linear-gradient(160deg,#1a1e28,#0e1117);display:grid;place-items:center;position:relative;transform:translateZ(30px)}
-    .frame::after{content:'';position:absolute;inset:14px;border:1px solid rgba(201,164,92,.35)}
-    .frame{overflow:hidden}
-    .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 30%;transform:scale(1.3);transform-origin:90% 30%}
-    .free-badge{position:absolute;left:1.6rem;top:1.6rem;z-index:1;padding:.5rem .8rem;background:rgba(11,13,18,.8);border:1px solid var(--gold);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+    .portrait{margin:0;width:100%;max-width:420px;justify-self:center}
+    .frame{padding:14px;border:1px solid var(--gold);background:linear-gradient(160deg,#1a1e28,#0e1117);box-shadow:0 40px 90px -50px rgba(201,164,92,.45)}
+    .frame img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+    figcaption{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.9rem}
+    .tag,.free-badge{display:flex;justify-content:center;gap:.45rem;align-items:center;padding:.6rem .5rem;border:1px solid var(--line);background:var(--surface-2);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+    .tag app-icon{color:var(--gold-2)}
+    .free-badge{border-color:var(--gold)}
     .free-badge strong{color:var(--gold-2);font-weight:600}
-    .tag{position:absolute;right:-1.2rem;bottom:2rem;display:flex;gap:.5rem;align-items:center;padding:.8rem 1.1rem;background:var(--surface-2);border:1px solid var(--line);font-size:.82rem;transform:translateZ(60px)}
     .about-copy{display:grid;gap:1.2rem}
     .about-copy p{margin:0}
     .highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.2rem;padding-top:1.8rem;border-top:1px solid var(--line)}
     .highlights div{display:grid;gap:.3rem}
     .highlights strong{font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--gold-2)}
     .highlights span{font-size:.86rem}
-    @media (max-width:900px){.about{grid-template-columns:1fr;gap:3rem}.highlights{grid-template-columns:1fr}.tag{right:1rem}}
+    @media (max-width:900px){.about{grid-template-columns:1fr;gap:3rem}.highlights{grid-template-columns:1fr}}
+    @media (max-width:420px){figcaption{grid-template-columns:1fr}}
 
     .pro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
     .pro{display:flex;align-items:center;gap:1rem;text-decoration:none;color:var(--ink);padding:1.6rem}

@@ -28,7 +28,7 @@ export const SITE = {
   title: 'REALTOR®',
   tagline: 'Residential & commercial real estate in Halifax — let’s find your dream.',
   location: 'Halifax, Nova Scotia',
-  photo: 'karthikeyan.jpg',
+  photo: 'karthikeyan-portrait.jpg',
   priceFrom: 'CA$99',
   freeConsult: 'Your first consultation is free — no obligation.',
   /** Google Calendar appointment booking page */

@@ -23,7 +23,7 @@ import { Icon } from './shared/icon';
           <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">About</a>
           <a routerLink="/services" routerLinkActive="active">Services</a>
           <a routerLink="/contact" routerLinkActive="active">Contact</a>
-          <a routerLink="/services" class="btn btn-gold btn-sm">Book now</a>
+          <a [href]="site.bookingUrl" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Book now</a>
         </nav>
       </div>
     </header>
@@ -43,6 +43,7 @@ import { Icon } from './shared/icon';
           <a routerLink="/">About</a>
           <a routerLink="/services">Services & booking</a>
           <a routerLink="/contact">Contact</a>
+          <a [href]="site.bookingUrl" target="_blank" rel="noopener"><app-icon name="calendar" /> Book an appointment</a>
         </div>
         <div>
           <h4>Connect</h4>

@@ -21,7 +21,7 @@ import { Tilt } from '../shared/tilt';
           <h3>Your first consultation is <span class="gold">free</span></h3>
           <p class="muted">A no-obligation conversation about your plans to buy or sell. After that, every session below is a flat {{ site.priceFrom }}.</p>
         </div>
-        <a class="btn btn-gold" routerLink="/contact" [queryParams]="{ service: 'Free first consultation' }">Book free consultation <app-icon name="arrow" /></a>
+        <a class="btn btn-gold" [href]="site.bookingUrl" target="_blank" rel="noopener"><app-icon name="calendar" /> Pick a time on my calendar</a>
       </div>
     </section>
 

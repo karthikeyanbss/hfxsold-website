@@ -16,6 +16,7 @@ import { Icon } from '../shared/icon';
 
     <section class="container grid">
       <aside class="info">
+        <a class="btn btn-gold book" [href]="site.bookingUrl" target="_blank" rel="noopener"><app-icon name="calendar" /> Book an appointment</a>
         <div class="row"><app-icon name="mail" /><div><small>Email</small><a [href]="'mailto:' + site.contact.email">{{ site.contact.email }}</a></div></div>
         <div class="row"><app-icon name="phone" /><div><small>Mobile</small><a [href]="site.contact.phoneHref">{{ site.contact.phone }}</a></div></div>
         <div class="row"><app-icon name="pin" /><div><small>Service area</small><span>{{ site.location }}</span></div></div>
@@ -76,6 +77,7 @@ import { Icon } from '../shared/icon';
     .grid{display:grid;grid-template-columns:4fr 7fr;gap:3rem;margin-top:2rem;align-items:start}
     @media (max-width:900px){.grid{grid-template-columns:1fr}}
     .info{display:grid;gap:1.6rem}
+    .book{justify-self:start}
     .row{display:flex;gap:1rem;align-items:flex-start}
     .row > app-icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);color:var(--gold-2);flex:none}
     .row small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}

@@ -15,6 +15,7 @@ import { Component, input } from '@angular/core';
         @case ('arrow') { <path d="M5 12h14M13 6l6 6-6 6"/> }
         @case ('check') { <path d="m5 12 5 5L20 7"/> }
         @case ('pin') { <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/> }
+        @case ('calendar') { <rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/> }
         @case ('clock') { <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/> }
       }
     </svg>

@@ -18,7 +18,7 @@ import { Tilt } from '../shared/tilt';
         <h1 class="reveal d1">Karthikeyan<br><span class="gold">Baskaran</span></h1>
         <p class="lead reveal d2">{{ site.tagline }}</p>
         <div class="cta reveal d3">
-          <a routerLink="/contact" [queryParams]="{ service: 'Free first consultation' }" class="btn btn-gold">Free first consultation <app-icon name="arrow" /></a>
+          <a [href]="site.bookingUrl" target="_blank" rel="noopener" class="btn btn-gold"><app-icon name="calendar" /> Book free consultation</a>
           <a routerLink="/services" class="btn">Services · {{ site.priceFrom }}</a>        </div>
         <div class="links reveal d3">
           @for (l of site.links; track l.label) {
@@ -90,9 +90,12 @@ import { Tilt } from '../shared/tilt';
       <div class="band card">
         <div>
           <h2>Ready to make your <span class="gold">next move?</span></h2>
-          <p class="muted">Book a session online in minutes — secure payment by Stripe.</p>
+          <p class="muted">Pick a time on my calendar for your free first consultation.</p>
         </div>
-        <a routerLink="/services" class="btn btn-gold">See services & book</a>
+        <div class="band-cta">
+          <a [href]="site.bookingUrl" target="_blank" rel="noopener" class="btn btn-gold"><app-icon name="calendar" /> Book a time</a>
+          <a routerLink="/services" class="btn">See services</a>
+        </div>
       </div>
     </section>
   `,
@@ -144,6 +147,7 @@ import { Tilt } from '../shared/tilt';
 
     .band{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:3.5rem;flex-wrap:wrap;border-color:var(--line)}
     .band p{margin:.6rem 0 0}
+    .band-cta{display:flex;gap:1rem;flex-wrap:wrap}
   `,
 })
 export class Home {

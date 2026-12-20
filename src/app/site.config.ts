@@ -81,7 +81,7 @@ export const SITE = {
       price: 'CA$99',
       unit: 'per session',
       features: ['Budget & affordability walkthrough', 'Halifax neighbourhood & market insight', 'Offer & negotiation game plan', 'Written summary after the call'],
-      stripeLink: 'https://buy.stripe.com/test_7sYfZa6h03jy0XD1NugEg00',
+      stripeLink: 'https://buy.stripe.com/28EfZactt7gb2gecEb6AM02',
     },
     {
       id: 'hire-realtor',
@@ -90,7 +90,7 @@ export const SITE = {
       price: 'CA$99',
       unit: 'booking deposit',
       features: ['Dedicated REALTOR® from start to close', 'Pricing / offer strategy & negotiation', 'Showings, paperwork & deadlines handled', 'Deposit terms explained on our first call'],
-      stripeLink: 'https://buy.stripe.com/test_8x2aEQeNw7zO5dT8bSgEg01',
+      stripeLink: 'https://buy.stripe.com/fZucMY2ST0RNf306fN6AM00',
       featured: true,
     },
     {
@@ -100,7 +100,7 @@ export const SITE = {
       price: 'CA$99',
       unit: 'per consultation',
       features: ['Comparative market analysis', 'Pre-listing prep & staging tips', 'Timing and pricing strategy', 'Marketing plan overview'],
-      stripeLink: 'https://buy.stripe.com/test_cNidR2fRAf2gdKpbo4gEg02',
+      stripeLink: 'https://buy.stripe.com/cNiaEQ1OP2ZV4om8nV6AM01',
     },
   ] as Service[],
 
